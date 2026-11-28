@@ -1,0 +1,11 @@
+Task,Owner,Deadline,Priority,Confidence,Source,Signals
+Fix the bugs by Friday,Priya Patel,2026-03-06,Medium,0.898,"Yes, I'll fix the bugs by Friday and send the release notes to the team tomorrow.",first-person commitment; modal + action verb; dep: subject + modal + action verb; deadline mentioned
+Send the release notes to the team tomorrow,Priya Patel,2026-03-05,High,0.766,"Yes, I'll fix the bugs by Friday and send the release notes to the team tomorrow.",imperative start; dep: imperative verb; deadline mentioned
+Investigate it today,Ahmed Khan,2026-03-04,High,0.898,"This is a blocker for the launch, so I'll investigate it today.",first-person commitment; modal + action verb; dep: subject + modal + action verb; deadline mentioned
+Update the pricing page before the launch,Unassigned,,Medium,0.805,We should also update the pricing page before the launch.,must/should; modal + action verb; dep: subject + modal + action verb
+Update the pricing page by next Monday,Sara Lee,2026-03-09,Medium,0.787,"Sara, please update the pricing page by next Monday.",please; modal + action verb; deadline mentioned
+Schedule a security review with the infra team,Unassigned,,Medium,0.775,"Also, we need to schedule a security review with the infra team.",need/has to; modal + action verb
+Schedule the security review for next week,Rahul Sharma,2026-03-11,Medium,0.898,I'll schedule the security review for next week.,first-person commitment; modal + action verb; dep: subject + modal + action verb; deadline mentioned
+Share the churn report by the end of the month,Priya Patel,2026-03-31,Low,0.898,I'll share the churn report by the end of the month.,first-person commitment; modal + action verb; dep: subject + modal + action verb; deadline mentioned
+Make sure the launch checklist is reviewed,Unassigned,,Medium,0.819,Let's make sure the launch checklist is reviewed.,let's; make sure; dep: imperative verb
+Review the launch checklist by Thursday,Ahmed Khan,2026-03-05,High,0.745,Ahmed will review the launch checklist by Thursday.,modal + action verb; dep: subject + modal + action verb; deadline mentioned
